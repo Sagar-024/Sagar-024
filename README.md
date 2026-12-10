@@ -5,7 +5,7 @@ Enjoying my time at an early-stage startup.
 
 <!-- HFLOW:START -->
 
-**32 PRs merged, 23 issues opened** in [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) ( Top contributor still )
+**32 PRs merged, 23 issues opened** in [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow).
 
 <!-- HFLOW:END -->
 
